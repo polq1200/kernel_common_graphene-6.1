@@ -32,6 +32,11 @@
 # Step 4 is solely used to allow module versioning in external modules,
 # where the CRC of each module is retrieved from the Module.symvers file.
 
+# Hardcode KBUILD_MODPOST_WARN
+
+KBUILD_MODPOST_WARN := 1
+
+
 PHONY := __modpost
 __modpost:
 
